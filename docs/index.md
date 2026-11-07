@@ -195,7 +195,7 @@ scientific Python stack alone (`geopandas`, `rasterio`, `xarray`, `libpysal`,
 Volume II uses the DisSModel ecosystem. Three packages are on PyPI:
 
 ```bash
-pip install dissmodel==0.6.6 disscube==0.6.0 disslucc==0.5.0
+pip install dissmodel==0.7.0 disscube==0.6.1 disslucc==0.5.1
 ```
 
 The packages of Part IV are installed from their GitHub releases: the model collections `dissmodel-ca` and `dissmodel-sysdyn`, and the agent extension `dissmodel-abm`:
@@ -214,9 +214,9 @@ services (Natural Earth, IBGE, INPE) and need network access.
 
 | Package | Version | Where | DOI |
 |---|---|---|---|
-| `dissmodel` | 0.6.6 | PyPI | [10.5281/zenodo.23246106](https://doi.org/10.5281/zenodo.23246106) |
-| `disscube` | 0.6.0 | PyPI | [10.5281/zenodo.23365403](https://doi.org/10.5281/zenodo.23365403) |
-| `disslucc` | 0.5.0 | PyPI | [10.5281/zenodo.23219338](https://doi.org/10.5281/zenodo.23219338) |
+| `dissmodel` | 0.7.0 | PyPI | *(DOI: add after the Zenodo release)* |
+| `disscube` | 0.6.1 | PyPI | *(DOI: add after the Zenodo release)* |
+| `disslucc` | 0.5.1 | PyPI | *(DOI: add after the Zenodo release)* |
 | `dissmodel-ca` | 0.2.0 | GitHub | [10.5281/zenodo.23593069](https://doi.org/10.5281/zenodo.23593069) |
 | `dissmodel-sysdyn` | 0.2.0 | GitHub | [10.5281/zenodo.23592996](https://doi.org/10.5281/zenodo.23592996) |
 | `dissmodel-abm` | 0.2.0 | GitHub | [10.5281/zenodo.23593099](https://doi.org/10.5281/zenodo.23593099) |

@@ -4,9 +4,9 @@ mkdocs-jupyter>=0.24
 mkdocs-print-site-plugin>=2.6
 pymdown-extensions>=10.0
 # DisSModel ecosystem, pinned to the releases the book was checked against
-dissmodel==0.6.6
-disscube==0.6.0
-disslucc==0.5.0
+dissmodel==0.7.0
+disscube==0.6.1
+disslucc==0.5.1
 geopandas
 rasterio
 rasterstats
