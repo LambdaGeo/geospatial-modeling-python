@@ -257,6 +257,15 @@ LambdaGEO Research Group, Federal University of Maranhão (UFMA).
 https://lambdageo.github.io/geospatial-modeling-python
 ```
 
+To cite the DisSModel framework itself, cite its paper:
+
+```
+Costa, S. S., Santos Jr., N. de J., Sousa, F. M., & Bezerra, D. da S. (2026).
+DisSModel: A Python Framework for Spatially Explicit Dynamic Modeling.
+Journal of Open Source Software, 11(128), 10827.
+https://doi.org/10.21105/joss.10827
+```
+
 ---
 
 *LambdaGEO Research Group · Federal University of Maranhão (UFMA)*
