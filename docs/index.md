@@ -232,7 +232,7 @@ The chapters that compare DisSModel with TerraME and LuccME, or that run a case 
 | `luccme-goldens` | 1.1.0 | Chapters 26, 30 | [10.5281/zenodo.23161342](https://doi.org/10.5281/zenodo.23161342) |
 | `terrame-docker` | 0.4.2 | Chapter 30 | [10.5281/zenodo.23160784](https://doi.org/10.5281/zenodo.23160784) |
 | `disscube-benchmark` | 1.1.0 | Chapter 30 | [10.5281/zenodo.23366475](https://doi.org/10.5281/zenodo.23366475) |
-| `disslucc-benchmark` | 0.3.0 | Chapters 26, 30 | *(DOI: add after the Zenodo release)* |
+| `disslucc-benchmark` | 0.3.0 | Chapters 26, 30 | [10.5281/zenodo.24890370](https://doi.org/10.5281/zenodo.24890370) |
 | `disscube-grids` | 1.1.0 | Chapter 28 | [10.5281/zenodo.23502247](https://doi.org/10.5281/zenodo.23502247) |
 | `open-lucc-workflow` | 1.1.0 | Chapter 31 | [10.5281/zenodo.23415814](https://doi.org/10.5281/zenodo.23415814) |
 
