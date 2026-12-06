@@ -6,7 +6,7 @@ pymdown-extensions>=10.0
 # DisSModel ecosystem, pinned to the releases the book was checked against
 dissmodel==0.7.0
 disscube==0.6.1
-disslucc==0.5.1
+disslucc==0.6.0
 geopandas
 rasterio
 rasterstats
