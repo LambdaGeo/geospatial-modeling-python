@@ -195,7 +195,7 @@ scientific Python stack alone (`geopandas`, `rasterio`, `xarray`, `libpysal`,
 Volume II uses the DisSModel ecosystem. Three packages are on PyPI:
 
 ```bash
-pip install dissmodel==0.7.0 disscube==0.6.1 disslucc==0.5.1
+pip install dissmodel==0.7.0 disscube==0.6.1 disslucc==0.6.0
 ```
 
 The packages of Part IV are installed from their GitHub releases: the model collections `dissmodel-ca` and `dissmodel-sysdyn`, and the agent extension `dissmodel-abm`:
@@ -214,9 +214,9 @@ services (Natural Earth, IBGE, INPE) and need network access.
 
 | Package | Version | Where | DOI |
 |---|---|---|---|
-| `dissmodel` | 0.7.0 | PyPI | *(DOI: add after the Zenodo release)* |
-| `disscube` | 0.6.1 | PyPI | *(DOI: add after the Zenodo release)* |
-| `disslucc` | 0.5.1 | PyPI | *(DOI: add after the Zenodo release)* |
+| `dissmodel` | 0.7.0 | PyPI | [10.5281/zenodo.24639023](https://doi.org/10.5281/zenodo.24639023) |
+| `disscube` | 0.6.1 | PyPI | [10.5281/zenodo.24638843](https://doi.org/10.5281/zenodo.24638843) |
+| `disslucc` | 0.6.0 | PyPI | [10.5281/zenodo.24889365](https://doi.org/10.5281/zenodo.24889365) |
 | `dissmodel-ca` | 0.2.0 | GitHub | [10.5281/zenodo.23593069](https://doi.org/10.5281/zenodo.23593069) |
 | `dissmodel-sysdyn` | 0.2.0 | GitHub | [10.5281/zenodo.23592996](https://doi.org/10.5281/zenodo.23592996) |
 | `dissmodel-abm` | 0.2.0 | GitHub | [10.5281/zenodo.23593099](https://doi.org/10.5281/zenodo.23593099) |
@@ -232,7 +232,7 @@ The chapters that compare DisSModel with TerraME and LuccME, or that run a case 
 | `luccme-goldens` | 1.1.0 | Chapters 26, 30 | [10.5281/zenodo.23161342](https://doi.org/10.5281/zenodo.23161342) |
 | `terrame-docker` | 0.4.2 | Chapter 30 | [10.5281/zenodo.23160784](https://doi.org/10.5281/zenodo.23160784) |
 | `disscube-benchmark` | 1.1.0 | Chapter 30 | [10.5281/zenodo.23366475](https://doi.org/10.5281/zenodo.23366475) |
-| `disslucc-benchmark` | 0.2.2 | Chapters 26, 30 | [10.5281/zenodo.23224097](https://doi.org/10.5281/zenodo.23224097) |
+| `disslucc-benchmark` | 0.3.0 | Chapters 26, 30 | [10.5281/zenodo.24890370](https://doi.org/10.5281/zenodo.24890370) |
 | `disscube-grids` | 1.1.0 | Chapter 28 | [10.5281/zenodo.23502247](https://doi.org/10.5281/zenodo.23502247) |
 | `open-lucc-workflow` | 1.1.0 | Chapter 31 | [10.5281/zenodo.23415814](https://doi.org/10.5281/zenodo.23415814) |
 
@@ -255,6 +255,15 @@ If you use this material in your research or teaching, please cite:
 Costa, S. S. (2026). Geospatial Modeling with Python (draft).
 LambdaGEO Research Group, Federal University of Maranhão (UFMA).
 https://lambdageo.github.io/geospatial-modeling-python
+```
+
+To cite the DisSModel framework itself, cite its paper:
+
+```
+Costa, S. S., Santos Jr., N. de J., Sousa, F. M., & Bezerra, D. da S. (2026).
+DisSModel: A Python Framework for Spatially Explicit Dynamic Modeling.
+Journal of Open Source Software, 11(128), 10827.
+https://doi.org/10.21105/joss.10827
 ```
 
 ---
