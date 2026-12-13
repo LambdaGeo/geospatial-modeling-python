@@ -122,6 +122,7 @@ nav:
 
     - "Part V — Domain Modeling: Land Use & Coastal Systems":
       - "Ch 26: Land Use and Cover Change Modeling":        part5/ch26_lucc.ipynb
+      - "Ch 26b: Validating Against Observations":         part5/ch26b_validation.ipynb
       - "Ch 27: Case Study — Coastal Dynamics":             part5/ch27_coastal.ipynb
 
     - Part VI — Data, Reproducibility & Verification:

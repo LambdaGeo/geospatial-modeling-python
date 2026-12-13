@@ -140,6 +140,7 @@ bookkeeping.*
 | Ch | Title | Notebook |
 |----|-------|----------|
 | 26 | Land Use and Cover Change Modeling | `part5/ch26_lucc.ipynb` |
+| 26b | Validating a Land Change Model Against Observations | `part5/ch26b_validation.ipynb` |
 | 27 | Case Study — Coastal Dynamics | `part5/ch27_coastal.ipynb` |
 
 ---
