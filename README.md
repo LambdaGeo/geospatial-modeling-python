@@ -1,6 +1,6 @@
 # Geospatial Modeling with Python
 
-**Sergio Souza Costa** — LambdaGEO, UFMA
+**Sergio Souza Costa**: LambdaGEO, UFMA
 
 A practical guide to geographic data science and discrete spatial simulation
 using the Python ecosystem and the [DisSModel](https://github.com/lambdageo/dissmodel) framework.
