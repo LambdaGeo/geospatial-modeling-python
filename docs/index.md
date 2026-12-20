@@ -47,7 +47,7 @@ Picks up exactly where Volume I leaves off and hands its concepts to
 spatial modeling framework this book's own research group develops —
 installation, every simulation paradigm as a framework, domain case
 studies, data preparation, reproducibility and verification against
-TerraME/LuccME, a complete experiment, and a TerraME/LUCCME migration guide. (The
+TerraME/LuccME, a complete experiment, and a TerraME/LuccME migration guide. (The
 `dissmodel` package's own API reference lives with the code, at
 [dissmodel.github.io/dissmodel](https://dissmodel.github.io/dissmodel/);
 this volume is the narrative path to it, not a substitute.)
@@ -65,7 +65,7 @@ this volume is the narrative path to it, not a substitute.)
 
 - **Part VII** — Scaling, Migration & Reference
   Ensemble scenarios, running models on the DisSModel Platform (optional),
-  migrating an existing TerraME/LUCCME model, and how to contribute to the
+  migrating an existing TerraME/LuccME model, and how to contribute to the
   ecosystem.
 
 ---
@@ -162,7 +162,7 @@ bookkeeping.*
 |----|-------|----------|
 | 32 | Ensemble Scenarios and Sensitivity Analysis | `part7/ch32_ensemble.ipynb` |
 | 33 | Running Models with the DisSModel Platform *(optional)* | `part7/ch33_platform.ipynb` |
-| 34 | Migrating from TerraME/LUCCME to DisSModel | `part7/ch34_migration.ipynb` |
+| 34 | Migrating from TerraME/LuccME to DisSModel | `part7/ch34_migration.ipynb` |
 | 35 | Architecture and Contributing | `part7/ch35_architecture.ipynb` |
 
 ---
@@ -235,7 +235,8 @@ The chapters that compare DisSModel with TerraME and LuccME, or that run a case 
 | `disscube-benchmark` | 1.1.0 | Chapter 30 | [10.5281/zenodo.23366475](https://doi.org/10.5281/zenodo.23366475) |
 | `disslucc-benchmark` | 0.3.0 | Chapters 26, 30 | [10.5281/zenodo.24890370](https://doi.org/10.5281/zenodo.24890370) |
 | `disscube-grids` | 1.1.0 | Chapter 28 | [10.5281/zenodo.23502247](https://doi.org/10.5281/zenodo.23502247) |
-| `open-lucc-workflow` | 1.1.0 | Chapter 31 | [10.5281/zenodo.23415814](https://doi.org/10.5281/zenodo.23415814) |
+| `open-lucc-workflow` | 1.1.0 | Chapter 31 (the recorded run) | [10.5281/zenodo.23415814](https://doi.org/10.5281/zenodo.23415814) |
+| `open-lucc-workflow` | 1.2.0 | Chapters 5, 29, 31 (container, archived inputs) | [10.5281/zenodo.25329965](https://doi.org/10.5281/zenodo.25329965) |
 
 ---
 

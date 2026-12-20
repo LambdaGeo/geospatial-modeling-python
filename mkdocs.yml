@@ -134,5 +134,5 @@ nav:
     - Part VII — Scaling, Migration & Reference:
       - "Ch 32: Ensemble Scenarios and Sensitivity Analysis": part7/ch32_ensemble.ipynb
       - "Ch 33 (optional): Running Models with the DisSModel Platform": part7/ch33_platform.ipynb
-      - "Ch 34: Migrating from TerraME/LUCCME to DisSModel": part7/ch34_migration.ipynb
+      - "Ch 34: Migrating from TerraME/LuccME to DisSModel": part7/ch34_migration.ipynb
       - "Ch 35: Architecture and Contributing":             part7/ch35_architecture.ipynb
