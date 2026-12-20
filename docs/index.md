@@ -1,6 +1,6 @@
 # Geospatial Modeling with Python
 
-**Sergio Souza Costa** — LambdaGEO, UFMA
+**Sergio Souza Costa**: LambdaGEO, UFMA
 
 ---
 
@@ -19,32 +19,32 @@ Feedback and corrections are welcome via the
 
 This book comes in two volumes, sharing one site and one numbering.
 
-## Volume I — Foundations (Ch 1–20)
+## Volume I: Foundations (Ch 1–20)
 
-A self-contained geographic data science and scientific Python course —
+A self-contained geographic data science and scientific Python course:
 **no DisSModel required**. Python fundamentals, Pandas, data cleaning,
 vector and raster geospatial analysis, spatial statistics, and the
 simulation paradigms (cellular automata, discrete-event simulation)
 built by hand before any framework enters the picture. If your interest
 is geospatial Python on its own, this volume is the whole book you need.
 
-- **Part I** — Scientific Python for Researchers
+- **Part I**: Scientific Python for Researchers
   Core tools and practices: Python fundamentals, Pandas, data cleaning, EDA,
   and software engineering for reproducible science.
 
-- **Part II** — Geographic Data Science
+- **Part II**: Geographic Data Science
   A dual-substrate approach covering both vector and raster data models,
   multidimensional arrays, spatial relationships, and raster-vector integration.
 
-- **Part III** — Foundations of Spatial Simulation
+- **Part III**: Foundations of Spatial Simulation
   Cellular automata, discrete-event simulation with salabim, NumPy
   vectorization, and the performance problem that motivates DisSModel.
 
-## Volume II — The DisSModel Ecosystem (Ch 21–35)
+## Volume II: The DisSModel Ecosystem (Ch 21–35)
 
 Picks up exactly where Volume I leaves off and hands its concepts to
 [DisSModel](https://github.com/DisSModel/dissmodel), the Python-native
-spatial modeling framework this book's own research group develops —
+spatial modeling framework this book's own research group develops:
 installation, every simulation paradigm as a framework, domain case
 studies, data preparation, reproducibility and verification against
 TerraME/LuccME, a complete experiment, and a TerraME/LuccME migration guide. (The
@@ -52,25 +52,25 @@ TerraME/LuccME, a complete experiment, and a TerraME/LuccME migration guide. (Th
 [dissmodel.github.io/dissmodel](https://dissmodel.github.io/dissmodel/);
 this volume is the narrative path to it, not a substitute.)
 
-- **Part IV** — DisSModel: Core and Paradigms
+- **Part IV**: DisSModel Core and Paradigms
   Installing and building models with DisSModel, then each simulation
-  paradigm in turn — system dynamics, cellular automata, agent-based modeling.
+  paradigm in turn: system dynamics, cellular automata, agent-based modeling.
 
-- **Part V** — Domain Modeling: Land Use & Coastal Systems
+- **Part V**: Domain Modeling of Land Use & Coastal Systems
   DisSLUCC's land-use change models and a full coastal dynamics case study.
 
-- **Part VI** — Data, Reproducibility & Verification
+- **Part VI**: Data, Reproducibility & Verification
   Spatial data cubes with DisSCube, experiment provenance, verification
   against TerraME and LuccME, and the Open LUCC workflow as a complete case.
 
-- **Part VII** — Scaling, Migration & Reference
+- **Part VII**: Scaling, Migration & Reference
   Ensemble scenarios, running models on the DisSModel Platform (optional),
   migrating an existing TerraME/LuccME model, and how to contribute to the
   ecosystem.
 
 ---
 
-## Part I — Scientific Python for Researchers
+## Part I: Scientific Python for Researchers
 
 *Chapters 1–5 are fully independent of DisSModel and can be read standalone.*
 
@@ -84,7 +84,7 @@ this volume is the narrative path to it, not a substitute.)
 
 ---
 
-## Part II — Geographic Data Science
+## Part II: Geographic Data Science
 
 *A dual-substrate treatment of spatial data: vector and raster as complementary
 models. Chapters 6–16 are fully independent of DisSModel.*
@@ -105,7 +105,7 @@ models. Chapters 6–16 are fully independent of DisSModel.*
 
 ---
 
-## Part III — Foundations of Spatial Simulation
+## Part III: Foundations of Spatial Simulation
 
 *Simulation paradigms built by hand, before DisSModel is introduced. All four
 chapters are readable without any DisSModel knowledge.*
@@ -115,13 +115,13 @@ chapters are readable without any DisSModel knowledge.*
 | 17 | Tools for Spatial Simulation | `part3/ch17_paradigms.ipynb` |
 | 18 | Cellular Automata from Scratch | `part3/ch18_ca.ipynb` |
 | 19 | Discrete-Event Simulation with salabim | `part3/ch19_des.ipynb` |
-| 20 | The Performance Problem — and the Solution | `part3/ch20_performance.ipynb` |
+| 20 | The Performance Problem, and the Solution | `part3/ch20_performance.ipynb` |
 
 ---
 
-## Part IV — DisSModel: Core and Paradigms
+## Part IV: DisSModel Core and Paradigms
 
-*Where the framework itself takes over — installation, architecture, and each
+*Where the framework itself takes over: installation, architecture, and each
 simulation paradigm from Part III revisited with DisSModel doing the
 bookkeeping.*
 
@@ -135,28 +135,28 @@ bookkeeping.*
 
 ---
 
-## Part V — Domain Modeling: Land Use & Coastal Systems
+## Part V: Domain Modeling of Land Use & Coastal Systems
 
 | Ch | Title | Notebook |
 |----|-------|----------|
 | 26 | Land Use and Cover Change Modeling | `part5/ch26_lucc.ipynb` |
 | 26b | Validating a Land Change Model Against Observations | `part5/ch26b_validation.ipynb` |
-| 27 | Case Study — Coastal Dynamics | `part5/ch27_coastal.ipynb` |
+| 27 | Coastal Dynamics (Case Study) | `part5/ch27_coastal.ipynb` |
 
 ---
 
-## Part VI — Data, Reproducibility & Verification
+## Part VI: Data, Reproducibility & Verification
 
 | Ch | Title | Notebook |
 |----|-------|----------|
 | 28 | Spatial Data Cubes | `part6/ch28_disscube.ipynb` |
 | 29 | Reproducibility and Experiment Provenance | `part6/ch29_provenance.ipynb` |
 | 30 | Verifying Against a Reference Implementation | `part6/ch30_verification.ipynb` |
-| 31 | Case Study — The Open LUCC Workflow | `part6/ch31_open_lucc.ipynb` |
+| 31 | The Open LUCC Workflow (Case Study) | `part6/ch31_open_lucc.ipynb` |
 
 ---
 
-## Part VII — Scaling, Migration & Reference
+## Part VII: Scaling, Migration & Reference
 
 | Ch | Title | Notebook |
 |----|-------|----------|

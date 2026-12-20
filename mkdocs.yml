@@ -85,15 +85,15 @@ nav:
   - "⇦ LambdaGeo ebooks": https://lambdageo.github.io/ebooks/
   - Home: index.md
 
-  - "Volume I — Foundations":
-    - Part I — Scientific Python for Researchers:
+  - "Volume I: Foundations":
+    - "Part I: Scientific Python for Researchers":
       - "Ch 1: The Scientific Python Ecosystem":          part1/ch01_ecosystem.ipynb
       - "Ch 2: The Geospatial Python Toolbox":            part1/ch02_toolbox.ipynb
       - "Ch 3: Tabular Data with Pandas":                 part1/ch03_pandas.ipynb
       - "Ch 4: Data Cleaning and Exploratory Analysis":    part1/ch04_cleaning_eda.ipynb
       - "Ch 5: Software Engineering for Scientific Python": part1/ch05_software_eng.ipynb
 
-    - Part II — Geographic Data Science:
+    - "Part II: Geographic Data Science":
       - "Ch 6: Introduction to Spatial Data":            part2/ch06_spatial_intro.ipynb
       - "Ch 7: Vector Data with GeoPandas":              part2/ch07_vector.ipynb
       - "Ch 8: Raster Data with NumPy and rasterio":     part2/ch08_raster.ipynb
@@ -106,32 +106,32 @@ nav:
       - "Ch 15: Visualizing Spatial Data":               part2/ch15_visualization.ipynb
       - "Ch 16: Raster-Vector Integration Patterns":     part2/ch16_integration.ipynb
 
-    - Part III — Foundations of Spatial Simulation:
+    - "Part III: Foundations of Spatial Simulation":
       - "Ch 17: Tools for Spatial Simulation":              part3/ch17_paradigms.ipynb
       - "Ch 18: Cellular Automata from Scratch":            part3/ch18_ca.ipynb
       - "Ch 19: Discrete-Event Simulation with salabim":    part3/ch19_des.ipynb
-      - "Ch 20: The Performance Problem — and the Solution": part3/ch20_performance.ipynb
+      - "Ch 20: The Performance Problem and Its Solution": part3/ch20_performance.ipynb
 
-  - "Volume II — The DisSModel Ecosystem":
-    - "Part IV — DisSModel: Core and Paradigms":
+  - "Volume II: The DisSModel Ecosystem":
+    - "Part IV: DisSModel Core and Paradigms":
       - "Ch 21: Introducing DisSModel":                     part4/ch21_dissmodel.ipynb
       - "Ch 22: Building Models with DisSModel":            part4/ch22_building.ipynb
       - "Ch 23: System Dynamics with DisSModel":            part4/ch23_sysdyn.ipynb
       - "Ch 24: Cellular Automata with DisSModel":          part4/ch24_ca_dissmodel.ipynb
       - "Ch 25: Agent-Based Modeling with DisSModel":       part4/ch25_abm.ipynb
 
-    - "Part V — Domain Modeling: Land Use & Coastal Systems":
+    - "Part V: Domain Modeling of Land Use & Coastal Systems":
       - "Ch 26: Land Use and Cover Change Modeling":        part5/ch26_lucc.ipynb
       - "Ch 26b: Validating Against Observations":         part5/ch26b_validation.ipynb
-      - "Ch 27: Case Study — Coastal Dynamics":             part5/ch27_coastal.ipynb
+      - "Ch 27: Coastal Dynamics (Case Study)":             part5/ch27_coastal.ipynb
 
-    - Part VI — Data, Reproducibility & Verification:
+    - "Part VI: Data, Reproducibility & Verification":
       - "Ch 28: Spatial Data Cubes":                        part6/ch28_disscube.ipynb
       - "Ch 29: Reproducibility and Experiment Provenance": part6/ch29_provenance.ipynb
       - "Ch 30: Verifying Against a Reference Implementation": part6/ch30_verification.ipynb
-      - "Ch 31: Case Study — The Open LUCC Workflow":       part6/ch31_open_lucc.ipynb
+      - "Ch 31: The Open LUCC Workflow (Case Study)":       part6/ch31_open_lucc.ipynb
 
-    - Part VII — Scaling, Migration & Reference:
+    - "Part VII: Scaling, Migration & Reference":
       - "Ch 32: Ensemble Scenarios and Sensitivity Analysis": part7/ch32_ensemble.ipynb
       - "Ch 33 (optional): Running Models with the DisSModel Platform": part7/ch33_platform.ipynb
       - "Ch 34: Migrating from TerraME/LuccME to DisSModel": part7/ch34_migration.ipynb
